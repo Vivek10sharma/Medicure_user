@@ -1,7 +1,5 @@
 const express = require('express');
 const expressHbs = require("express-handlebars");
-const connection = require('./db');
-const bcrypt = require('bcrypt');
 const session = require('express-session');
 const cookieParser = require('cookie-parser');
 
